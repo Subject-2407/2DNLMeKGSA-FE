@@ -28,7 +28,6 @@ Hasil per citra disimpan di `results/per_image_test/` (otomatis *resume* jika te
 ### 2. Survey & Tinjauan Terbaru *Multilevel Thresholding*
 
 * Amiriebrahimabadi, M., Rouhi, Z., & Mansouri, N. (2024). A comprehensive survey of multi-level thresholding segmentation methods for image processing. *Archives of Computational Methods in Engineering*. https://doi.org/10.1007/s11831-024-10093-8
-* Houssein, E. H., Helmy, B. E., Oliva, D., Elngar, A. A., & Shaban, H. (2021). Multi-level thresholding image segmentation based on nature-inspired optimization algorithms: A comprehensive review. *Artificial Intelligence Review* / *Studies in Computational Intelligence*, Springer. https://doi.org/10.1007/s10462-021-10061-z
 * Pare, S., Kumar, A., Singh, G. K., & Bajaj, V. (2019). Image segmentation using multilevel thresholding: A research review. *Iranian Journal of Science and Technology, Transactions of Electrical Engineering, 44*, 1–29. https://doi.org/10.1007/s40998-019-00251-1
 
 ### 3. 2D Fuzzy Entropy & Fuzzy *Multilevel Thresholding*
