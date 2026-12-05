@@ -32,8 +32,6 @@ Hasil per citra disimpan di `results/per_image_test/` (otomatis *resume* jika te
 
 ### 3. 2D Fuzzy Entropy & Fuzzy *Multilevel Thresholding*
 
-* Cheng, H. D., Chen, Y. H., & Jiang, X. H. (2000). Thresholding using two-dimensional histogram and fuzzy entropy principle. *IEEE Transactions on Image Processing, 9*(4), 732–735. https://doi.org/10.1109/83.841949
-* Tao, W.-B., Tian, J.-W., & Liu, J. (2003). Image segmentation by three-level thresholding based on maximum fuzzy entropy and genetic algorithm. *Pattern Recognition Letters, 24*(16), 3069–3078. https://doi.org/10.1016/S0167-8655(03)00166-1
 * Song, S., Jia, H., & Ma, J. (2019). A chaotic electromagnetic field optimization algorithm based on fuzzy entropy for multilevel thresholding color image segmentation. *Entropy, 21*(4), 398. https://doi.org/10.3390/e21040398
 
 ### 4. Histogram 2D, Non-Local Means (NLM), 2D Otsu, & 2D Entropi
