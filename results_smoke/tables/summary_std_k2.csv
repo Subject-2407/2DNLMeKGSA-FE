@@ -1,0 +1,13 @@
+hist,objective,BDE,PRI,VoI,GCE,SSIM,FSIM,RMSE,PSNR,NCC,AD,MD,NAE,opt_time_s
+1D,fuzzy,,,,,,,,,,,,,
+1D,kapur,,,,,,,,,,,,,
+1D,otsu,,,,,,,,,,,,,
+1D,renyi,,,,,,,,,,,,,
+2D_mean,fuzzy,,,,,,,,,,,,,
+2D_mean,kapur,,,,,,,,,,,,,
+2D_mean,otsu,,,,,,,,,,,,,
+2D_mean,renyi,,,,,,,,,,,,,
+2D_nlm,fuzzy,,,,,,,,,,,,,
+2D_nlm,kapur,,,,,,,,,,,,,
+2D_nlm,otsu,,,,,,,,,,,,,
+2D_nlm,renyi,,,,,,,,,,,,,
